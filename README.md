@@ -235,7 +235,7 @@ Example explanations:
 ## 1. Clone Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/gridsense-ai.git
+git clone https://github.com/vipul-09/gridsense-ai.git
 cd gridsense-ai
 ```
 
